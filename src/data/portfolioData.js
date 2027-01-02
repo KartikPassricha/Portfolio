@@ -22,9 +22,9 @@ export const PORTFOLIO = {
   },
 
   socials: {
-    github: '',
-    linkedin: '',
-    leetcode: '',
+    github: 'https://github.com/KartikPassricha',
+    linkedin: 'https://www.linkedin.com/in/kartik-passricha-97b200293/',
+    leetcode: 'https://leetcode.com/u/Kartik1312/',
   },
 
   resume: {
