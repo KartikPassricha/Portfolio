@@ -34,9 +34,9 @@ export const PORTFOLIO = {
    * When left empty, icons stay accessible and prompt cleanly instead of linking nowhere.
    */
   socials: {
-    github: '', // e.g. 'https://github.com/your-username'
-    linkedin: '', // e.g. 'https://www.linkedin.com/in/your-handle'
-    leetcode: '', // e.g. 'https://leetcode.com/u/your-username'
+    github: 'https://github.com/KartikPassricha', // e.g. 'https://github.com/your-username'
+    linkedin: 'https://www.linkedin.com/in/kartik-passricha-97b200293/', // e.g. 'https://www.linkedin.com/in/your-handle'
+    leetcode: 'https://leetcode.com/u/Kartik1312/', // e.g. 'https://leetcode.com/u/your-username'
   },
 
   /**
