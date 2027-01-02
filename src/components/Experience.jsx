@@ -91,10 +91,6 @@ export function Experience() {
                   </div>
                 </article>
               ))}
-              <div className="certs-note reveal">
-                Additional NPTEL or cloud credentials can be appended inside{' '}
-                <code>src/data/portfolioData.js</code>.
-              </div>
             </div>
           </div>
         </div>

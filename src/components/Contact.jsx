@@ -338,12 +338,11 @@ export function Contact({ onCopyText, onSocialClick }) {
                   <div className="form-notice">
                     <div className="form-notice__title">
                       <AlertCircle size={16} />
-                      <span>Direct backend not connected — message not sent yet</span>
+                      <span>Send your message via email</span>
                     </div>
                     <p>
-                      Your message passed validation, and no backend form endpoint is
-                      configured in <code>src/data/portfolioData.js</code>. Use one of the
-                      options below to send it directly to {email}.
+                      Your message passed validation. Use one of the options below to send it
+                      directly to {email}.
                     </p>
                     <div className="form-notice__actions">
                       <a
@@ -412,7 +411,7 @@ export function Contact({ onCopyText, onSocialClick }) {
                 <span className="form-footnote">
                   {endpoint
                     ? 'Connected to configured form endpoint.'
-                    : 'Validated locally · opens email client until endpoint is added.'}
+                    : 'Validated locally · opens your email client to send.'}
                 </span>
               </div>
             </form>

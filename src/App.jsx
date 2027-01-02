@@ -67,31 +67,25 @@ export default function App() {
         return;
       }
       const label = platform === 'github' ? 'GitHub' : 'LinkedIn';
-      showToast(
-        `${label} URL is not configured yet — add it in src/data/portfolioData.js.`
-      );
+      showToast(`${label} profile link will be available soon.`);
     },
     [showToast]
   );
 
   const handleRepoUnavailable = useCallback(
     (title) => {
-      showToast(
-        `Add the GitHub repository URL for ${title} in src/data/portfolioData.js.`
-      );
+      showToast(`Repository link for ${title} will be available soon.`);
     },
     [showToast]
   );
 
   const handleDownloadResume = useCallback(async () => {
-    const { url, fileName, expectedLocation } = PORTFOLIO.resume;
+    const { url, fileName } = PORTFOLIO.resume;
     try {
       const res = await fetch(url, { method: 'HEAD' });
       const contentType = (res.headers.get('content-type') || '').toLowerCase();
       if (!res.ok || contentType.includes('text/html')) {
-        showToast(
-          `Resume PDF not found yet — place ${fileName} at ${expectedLocation}.`
-        );
+        showToast('Resume PDF is currently unavailable. Please reach out via email.');
         return;
       }
       const anchor = document.createElement('a');
@@ -102,9 +96,7 @@ export default function App() {
       anchor.remove();
       showToast(`Downloading ${fileName}...`);
     } catch {
-      showToast(
-        `Resume PDF could not be checked — place ${fileName} at ${expectedLocation}.`
-      );
+      showToast('Resume PDF is currently unavailable. Please reach out via email.');
     }
   }, [showToast]);
 

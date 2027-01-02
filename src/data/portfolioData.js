@@ -296,7 +296,7 @@ export const PORTFOLIO = {
    * Toggle whether to display the extensible "Next Project Slot" card.
    * Add new objects to `projects` above as you ship them.
    */
-  showFutureProjectSlot: true,
+  showFutureProjectSlot: false,
 
   experienceTimeline: [
     {

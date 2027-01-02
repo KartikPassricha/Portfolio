@@ -165,14 +165,13 @@ export function Projects({ onSelectProject, onRepoUnavailable }) {
                   <Plus size={18} />
                 </div>
                 <div>
-                  <h3 className="project-slot__title">Ready for Upcoming Projects</h3>
+                  <h3 className="project-slot__title">More Projects Coming Soon</h3>
                   <p className="project-slot__desc">
-                    This grid scales automatically — append new project objects inside{' '}
-                    <code>src/data/portfolioData.js</code>.
+                    Currently exploring new ideas across Agentic AI, applied ML, and full-stack systems.
                   </p>
                 </div>
               </div>
-              <span className="tag">Extensible Slot</span>
+              <span className="tag">In Progress</span>
             </div>
           )}
         </div>
