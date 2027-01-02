@@ -1,15 +1,8 @@
-/* ==========================================================================
-   Design Tokens — Dark (default) & Light themes
-   Crafted for calm, high-contrast engineering aesthetics
-   ========================================================================== */
-
 :root {
-  /* Fonts */
   --font-display: 'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif;
   --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Type scale */
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
@@ -19,7 +12,6 @@
   --text-3xl: clamp(1.75rem, 3vw, 2.35rem);
   --text-hero: clamp(2.45rem, 5.4vw, 4.15rem);
 
-  /* Layout */
   --container-max: 1180px;
   --nav-height: 68px;
   --section-pad: clamp(3.75rem, 7.5vw, 6.5rem);
@@ -29,7 +21,6 @@
   --radius-lg: 20px;
   --radius-full: 999px;
 
-  /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
   --dur-fast: 160ms;

@@ -44,7 +44,7 @@ export function Contact({ onCopyText, onSocialClick }) {
   const [errors, setErrors] = useState({});
   const [copiedField, setCopiedField] = useState(null);
   const [submitting, setSubmitting] = useState(false);
-  const [status, setStatus] = useState(null); // { type: 'no-backend' | 'success' | 'error', payload? }
+  const [status, setStatus] = useState(null);
 
   const { email, phone, phoneHref } = PORTFOLIO.profile;
   const endpoint = PORTFOLIO.contact.formEndpoint.trim();
@@ -83,7 +83,6 @@ export function Contact({ onCopyText, onSocialClick }) {
 
     setErrors({});
 
-    // Honest handling when no backend/email API endpoint is configured
     if (!endpoint) {
       setStatus({
         type: 'no-backend',

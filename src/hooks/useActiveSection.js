@@ -20,7 +20,6 @@ export function useActiveSection(sectionIds) {
         }
       }
 
-      // Snap to last section when near document bottom
       if (
         window.innerHeight + window.scrollY >=
         document.documentElement.scrollHeight - 40

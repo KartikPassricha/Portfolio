@@ -105,7 +105,6 @@ export function NeuralCanvas({ theme, reducedMotion }) {
       const cy = height * 0.48;
       const minDim = Math.min(width, height);
 
-      // Soft central ambient glow
       const glow = ctx.createRadialGradient(cx, cy, 4, cx, cy, minDim * 0.46);
       glow.addColorStop(0, `rgba(${colors.primary}, ${isLight ? 0.1 : 0.14})`);
       glow.addColorStop(0.55, `rgba(${colors.secondary}, ${isLight ? 0.05 : 0.08})`);
@@ -115,7 +114,6 @@ export function NeuralCanvas({ theme, reducedMotion }) {
       ctx.arc(cx, cy, minDim * 0.46, 0, Math.PI * 2);
       ctx.fill();
 
-      // Delicate orbital rings
       [0.24, 0.36, 0.44].forEach((scale, idx) => {
         ctx.save();
         ctx.strokeStyle = colors.ring;
@@ -138,7 +136,6 @@ export function NeuralCanvas({ theme, reducedMotion }) {
       const pos = getPositions(t);
       const activeIdx = hoveredRef.current;
 
-      // Edges
       EDGES.forEach(([a, b]) => {
         const na = pos[a];
         const nb = pos[b];
@@ -153,7 +150,6 @@ export function NeuralCanvas({ theme, reducedMotion }) {
         ctx.stroke();
       });
 
-      // Travelling signal packets
       if (!reducedMotion) {
         PACKETS.forEach((p) => {
           const [a, b] = EDGES[p.edgeIndex];
@@ -176,14 +172,12 @@ export function NeuralCanvas({ theme, reducedMotion }) {
         });
       }
 
-      // Nodes
       pos.forEach((n, idx) => {
         const rgb = n.group === 'secondary' ? colors.secondary : colors.primary;
         const isHovered = activeIdx === idx;
         const isCore = n.group === 'core';
         const r = n.radius + (isHovered ? 3 : 0);
 
-        // Outer halo
         if (isCore || isHovered) {
           ctx.beginPath();
           ctx.arc(n.px, n.py, r + 9, 0, Math.PI * 2);
@@ -191,7 +185,6 @@ export function NeuralCanvas({ theme, reducedMotion }) {
           ctx.fill();
         }
 
-        // Core circle
         ctx.beginPath();
         ctx.arc(n.px, n.py, r, 0, Math.PI * 2);
         ctx.fillStyle = colors.coreBg;
@@ -200,13 +193,11 @@ export function NeuralCanvas({ theme, reducedMotion }) {
         ctx.strokeStyle = `rgba(${rgb}, ${isCore || isHovered ? 0.98 : 0.72})`;
         ctx.stroke();
 
-        // Inner dot
         ctx.beginPath();
         ctx.arc(n.px, n.py, isCore ? 4.2 : 2.6, 0, Math.PI * 2);
         ctx.fillStyle = `rgba(${rgb}, 1)`;
         ctx.fill();
 
-        // Mono label with subtle backing pill so orbital lines never obscure text
         const labelFont = `600 ${isCore ? 10.5 : 9.5}px "JetBrains Mono", ui-monospace, monospace`;
         ctx.font = labelFont;
         ctx.textAlign = 'center';

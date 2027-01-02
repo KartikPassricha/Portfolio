@@ -20,18 +20,15 @@ export function ProjectVisual({ type }) {
             </linearGradient>
           </defs>
 
-          {/* subtle bg rings */}
           <circle cx="260" cy="155" r="132" stroke="rgba(148,163,184,0.1)" strokeDasharray="4 6" />
           <circle cx="260" cy="155" r="88" stroke="rgba(56,189,248,0.14)" />
 
-          {/* connecting flows */}
           <path d="M138 66 L202 126" stroke="#38BDF8" strokeOpacity="0.48" strokeWidth="1.5" />
           <path d="M138 155 L194 155" stroke="#38BDF8" strokeOpacity="0.48" strokeWidth="1.5" />
           <path d="M138 244 L202 184" stroke="#8B5CF6" strokeOpacity="0.48" strokeWidth="1.5" />
           <path d="M326 142 L384 96" stroke="#38BDF8" strokeOpacity="0.52" strokeWidth="1.5" />
           <path d="M326 168 L384 214" stroke="#8B5CF6" strokeOpacity="0.52" strokeWidth="1.5" />
 
-          {/* left source nodes */}
           <rect x="20" y="42" width="118" height="48" rx="10" fill={`url(#${blueId})`} stroke="rgba(56,189,248,0.45)" />
           <text x="79" y="62" textAnchor="middle" fill="#F5F7FA" fontSize="11" fontFamily="JetBrains Mono, monospace" fontWeight="600">CPCB Stations</text>
           <text x="79" y="78" textAnchor="middle" fill="#9CA3AF" fontSize="9.5" fontFamily="Inter, sans-serif">Delhi NCR live AQI</text>
@@ -44,7 +41,6 @@ export function ProjectVisual({ type }) {
           <text x="79" y="240" textAnchor="middle" fill="#F5F7FA" fontSize="11" fontFamily="JetBrains Mono, monospace" fontWeight="600">Hybrid RAG</text>
           <text x="79" y="256" textAnchor="middle" fill="#9CA3AF" fontSize="9.5" fontFamily="Inter, sans-serif">MiniLM + BM25 + CE</text>
 
-          {/* central orchestrator */}
           <rect x="194" y="106" width="132" height="98" rx="16" fill="#0E1525" stroke="#38BDF8" strokeWidth="1.6" />
           <circle cx="260" cy="133" r="10" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" />
           <circle cx="260" cy="133" r="3.5" fill="#38BDF8" />
@@ -52,7 +48,6 @@ export function ProjectVisual({ type }) {
           <text x="260" y="177" textAnchor="middle" fill="#7DD3FC" fontSize="9.5" fontFamily="JetBrains Mono, monospace">AQI · Weather · KB</text>
           <text x="260" y="191" textAnchor="middle" fill="#9CA3AF" fontSize="9" fontFamily="Inter, sans-serif">Specialized routing</text>
 
-          {/* right outputs */}
           <rect x="384" y="64" width="116" height="62" rx="11" fill={`url(#${blueId})`} stroke="rgba(56,189,248,0.42)" />
           <text x="442" y="88" textAnchor="middle" fill="#F5F7FA" fontSize="11" fontFamily="JetBrains Mono, monospace" fontWeight="600">Health Advisory</text>
           <text x="442" y="104" textAnchor="middle" fill="#9CA3AF" fontSize="9.5" fontFamily="Inter, sans-serif">Personalized guidance</text>
@@ -63,7 +58,6 @@ export function ProjectVisual({ type }) {
           <text x="442" y="224" textAnchor="middle" fill="#9CA3AF" fontSize="9.5" fontFamily="Inter, sans-serif">SQLAlchemy ORM</text>
           <text x="442" y="237" textAnchor="middle" fill="#C4B5FD" fontSize="8.5" fontFamily="JetBrains Mono, monospace">Forecast APIs</text>
 
-          {/* status footer label */}
           <text x="260" y="294" textAnchor="middle" fill="#8B95A7" fontSize="9.5" fontFamily="JetBrains Mono, monospace">
             AIRGUARD ARCHITECTURE · DELHI NCR INTELLIGENCE PIPELINE
           </text>
@@ -124,7 +118,6 @@ export function ProjectVisual({ type }) {
         <rect x="148" y="118" width="72" height="19" rx="5" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.4)" />
         <text x="184" y="131" textAnchor="middle" fill="#34D399" fontSize="8.8" fontFamily="JetBrains Mono, monospace" fontWeight="600">81%+ ACC</text>
 
-        {/* mini multi-class probability bars */}
         <rect x="270" y="62" width="134" height="80" rx="10" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.32)" />
         <text x="284" y="81" fill="#F5F7FA" fontSize="9.2" fontFamily="JetBrains Mono, monospace" fontWeight="600">Multi-Class Eval</text>
         <rect x="284" y="92" width="90" height="6" rx="3" fill="rgba(245,247,250,0.08)" />

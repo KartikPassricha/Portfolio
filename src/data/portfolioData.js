@@ -1,11 +1,3 @@
-/**
- * Single source of truth for Kartik Passricha's portfolio.
- *
- * All external URLs (GitHub, LinkedIn, repo links, live demos, contact endpoint)
- * are intentionally left unpopulated (`''`) rather than guessed. Update them
- * here and the UI will automatically enable direct links / form submission.
- */
-
 export const PORTFOLIO = {
   profile: {
     name: 'Kartik Passricha',
@@ -29,32 +21,20 @@ export const PORTFOLIO = {
       'Building reliable, intelligent software across Agentic AI, RAG, NLP, and modern web engineering.',
   },
 
-  /**
-   * External profile URLs — paste your real URLs here.
-   * When left empty, icons stay accessible and prompt cleanly instead of linking nowhere.
-   */
   socials: {
-    github: '', // e.g. 'https://github.com/your-username'
-    linkedin: '', // e.g. 'https://www.linkedin.com/in/your-handle'
-    leetcode: '', // e.g. 'https://leetcode.com/u/your-username'
+    github: '',
+    linkedin: '',
+    leetcode: '',
   },
 
-  /**
-   * Resume PDF configuration.
-   * Drop your PDF into: public/assets/Kartik_Passricha_Resume.pdf
-   */
   resume: {
     url: './assets/Kartik_Passricha_Resume.pdf',
     fileName: 'Kartik_Passricha_Resume.pdf',
     expectedLocation: 'public/assets/Kartik_Passricha_Resume.pdf',
   },
 
-  /**
-   * Optional contact form backend endpoint (e.g. Formspree or Web3Forms).
-   * Leave empty to keep honest client-side validation + prefilled email handoff.
-   */
   contact: {
-    formEndpoint: '', // e.g. 'https://formspree.io/f/xxxxxxx'
+    formEndpoint: '',
   },
 
   navLinks: [
@@ -220,8 +200,8 @@ export const PORTFOLIO = {
         'RAG',
         'ML',
       ],
-      githubUrl: '', // Paste real repo URL here when ready
-      liveUrl: '', // Only shown when a real deployed URL is supplied
+      githubUrl: '',
+      liveUrl: '',
     },
     {
       id: 'nexusbot',
@@ -254,7 +234,7 @@ export const PORTFOLIO = {
         'Markovify',
         'JSON',
       ],
-      githubUrl: '', // Paste real repo URL here when ready
+      githubUrl: '',
       liveUrl: '',
     },
     {
@@ -287,15 +267,11 @@ export const PORTFOLIO = {
         'FastAPI',
         'PostgreSQL',
       ],
-      githubUrl: '', // Paste real repo URL here when ready
+      githubUrl: '',
       liveUrl: '',
     },
   ],
 
-  /**
-   * Toggle whether to display the extensible "Next Project Slot" card.
-   * Add new objects to `projects` above as you ship them.
-   */
   showFutureProjectSlot: false,
 
   experienceTimeline: [
@@ -334,10 +310,6 @@ export const PORTFOLIO = {
     },
   ],
 
-  /**
-   * Verified certifications from resume PDF.
-   * Add credentialUrl when you want a clickable "Verify" link on any card.
-   */
   certifications: [
     {
       id: 'oci-ai',
@@ -381,9 +353,6 @@ export const PORTFOLIO = {
     },
   ],
 
-  /**
-   * Verified achievements & milestones — strictly grounded in the resume PDF + updated CGPA.
-   */
   achievements: [
     {
       id: 'leetcode',

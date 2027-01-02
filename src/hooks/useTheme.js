@@ -22,7 +22,6 @@ export function useTheme() {
     try {
       window.localStorage.setItem(STORAGE_KEY, theme);
     } catch {
-      // Ignore storage quota / privacy mode errors
     }
   }, [theme]);
 

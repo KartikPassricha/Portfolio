@@ -1,9 +1,7 @@
-# Dependencies & build output
 node_modules/
 dist/
 dist-ssr/
 
-# Local env & editor files
 .env
 .env.*
 *.local
